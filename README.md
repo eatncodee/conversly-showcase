@@ -61,14 +61,6 @@ flowchart LR
 
 Python, FastAPI, LiveKit (WebRTC), Silero VAD, Sarvam speech-to-text, Gemini, Cartesia text-to-speech with Sarvam as the backup voice, ChromaDB, SQLite, pytest, Docker and GitHub Actions.
 
-## Limits
-
-- **Not deployed publicly.** It has been run on a laptop against the live speech, LLM and LiveKit services.
-- **The latency samples are small.** Most of the remaining wait is the LLM, on a free-tier key whose speed varies a lot between calls.
-- **The search scores may be a little high.** The search was tuned on the same questions it is scored on, and the "before" score is a re-run of the old search under slightly different conditions from the old app.
-- **Only Hindi, English and a mix of the two were tested.**
-- **Echo was checked only in my own calls,** not across different devices and browsers.
-
 ## Source
 
 Source is private, available on request: [github.com/eatncodee](https://github.com/eatncodee)
