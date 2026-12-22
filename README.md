@@ -8,7 +8,13 @@ Conversly is a real-time voice assistant for your own documents. You ask a quest
 
 ## Demo
 
-> **Placeholder: demo video or screenshot to be added.**
+| Invite-only access | Ready to talk |
+|---|---|
+| ![Conversly invite code screen](images/invite.png) | ![Conversly start screen with a Start talking button](images/ready.png) |
+| **Speaking an answer, with its source** | **Live captions while you speak** |
+| ![Conversly speaking an answer, with the transcript and its source on the right](images/answer.png) | ![Conversly showing a live caption of a question in mixed Hindi and English](images/captions.png) |
+
+*The app's interface, with a sample conversation. Click an image to enlarge it.*
 
 ## What it does
 
